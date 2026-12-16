@@ -1,0 +1,27 @@
+
+/* Базовые настройки страницы */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  background: #101114;
+}
+
+#root {
+  min-height: 100vh;
+}
